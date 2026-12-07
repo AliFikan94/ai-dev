@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="shortcut icon" href="pic.png" type="image/x-icon">
+</head>
+<body>
+    <!-- 1. Navbar with required links -->
+    <header>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <p>
+                Good morning,<br>
+                welcome to my personal portfolio page.
+            </p>
+            <img src="pic.png" alt="Sample preview image" width="300">
+        </section>
+
+        <!-- 2a. About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a web developer. I'm here to learn more about building and app development, and also network.</p>
+            
+            <video src="video.mp4" width="640" height="360" controls muted loop poster="pic.png">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- 2b. Work Section -->
+        <section id="work">
+            <h2>My Work</h2>
+            <ul>
+                <li><strong>HTML Project 1:</strong> Built a semantic portfolio webpage.</li>
+                <li><strong>App Prototype:</strong> Designed a basic web application interface.</li>
+            </ul>
+            
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/DjkYwmCSWGg"
+                title="YouTube video player"
+                style="border: 0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- 2c. Resume Section (using a table) -->
+        <section id="resume">
+            <h2>Resume</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Experience / Education</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026</td>
+                        <td>GoMyCode</td>
+                        <td>Web Development Student</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2d. Contact Section (using HTML Forms) -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <div>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40" required></textarea>
+                </div>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 3. Page Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
